@@ -1,5 +1,7 @@
 # Áurea Den
 
+[SITE](https://aurea-den.netlify.app/)
+
 Catálogo de filmes feito como trabalho de ETEC pela equipe **Devs Den**.
 
 ## Sobre o projeto
