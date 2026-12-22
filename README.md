@@ -46,7 +46,7 @@ The `.env` file needs `DATABASE_URL` and `SECRET_KEY`. Set your own `SECRET_KEY`
 |---|---|
 | Felipe Barbosa Santos | Back end, JavaScript and project lead |
 | Guilherme Miguel Rodrigues Pereira Lakonski | Footer and credits section |
-| Richard Murilo Araujo Freires | Navbar and header |
+| Richard Murilo Araujo Freire | Navbar and header |
 | Gabriel Fernandes Barbarini | CSS |
 | Cauan Machado de Souza | Tests |
 | Eduardo Antonio de Oliveira Bargueiras | Content (movie registration) |
