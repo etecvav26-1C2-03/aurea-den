@@ -4,7 +4,7 @@
 
 A full-stack movie catalog with user accounts, an admin panel and filters, built by **Anseris Den** as a project at ETEC Vasco Antonio Venchiarutti, class 1C2.
 
-Live site: [aurea-den.netlify.app](https://aurea-den.netlify.app/)
+Live site: [aureaden.felipebsa.com.br](https://aureaden.felipebsa.com.br)
 
 ## What it does
 

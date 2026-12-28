@@ -4,7 +4,7 @@
 
 Catálogo de filmes com contas de usuário, painel de administração e filtros, desenvolvido pela equipe **Anseris Den** como trabalho da ETEC.
 
-🔗 **Site no ar:** [aurea-den.netlify.app](https://aurea-den.netlify.app/)
+🔗 **Site no ar:** [aureaden.felipebsa.com.br](https://aureaden.felipebsa.com.br)
 
 
 ---
